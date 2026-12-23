@@ -1,5 +1,71 @@
 [
  {
+  "_id": "6b2a5751394ee3aefd330df0",
+  "userId": {
+   "_id": "6a6e34c9c4d0e314ea782eb2",
+   "name": "Mohammed Yakub",
+   "email": "mohammedyakubpasha880@gmail.com",
+   "image": "https://lh3.googleusercontent.com/a/ACg8ocIn4BxF5b3tPPSwoLDNvH2asjN-fX518EripQDIg_pmksri1w=s96-c"
+  },
+  "workspaceId": "6b0049b6db5770c0e8fdf735",
+  "title": "",
+  "content": "\ud83d\udd25 This is pure gold!\n\nThe most satisfying video ever S2P42.\n\nShare with your friends! \ud83d\udd04\n\n#funny #comedy #reels #explore #fyp",
+  "mediaItems": [
+   {
+    "_id": "6b2a5752394ee3aefd330dfb",
+    "url": "https://v1.pinimg.com/videos/mc/expMp4/24/b5/16/24b516fbf52af4a2de31315088e2431d_t1.mp4",
+    "type": "video"
+   }
+  ],
+  "scheduledFor": "2026-12-23T01:30:00.000Z",
+  "timezone": "Asia/Kolkata",
+  "status": "published",
+  "tags": [],
+  "hashtags": [],
+  "mentions": [],
+  "visibility": "public",
+  "crosspostingEnabled": true,
+  "metadata": {
+   "usageCounted": true
+  },
+  "publishingClaimedAt": "2026-12-23T01:30:21.391Z",
+  "recycling": {
+   "enabled": false,
+   "gapFreq": "month",
+   "recycleCount": 0,
+   "contentVariations": [],
+   "contentVariationIndex": 0
+  },
+  "lastEnqueuedAt": "2026-12-23T01:30:35.626Z",
+  "createdAt": "2026-12-22T10:56:18.813Z",
+  "updatedAt": "2026-12-23T01:32:00.355Z",
+  "platforms": [
+   {
+    "_id": "6b2a5752394ee3aefd330df8",
+    "platform": "instagram",
+    "accountId": {
+     "_id": "6a6e3541df17280d939c7c5e",
+     "platform": "instagram",
+     "username": "studydyeing",
+     "displayName": "studydying",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
+     "isActive": true,
+     "profileId": "6a6e34c9c4d0e314ea782f10"
+    },
+    "profileId": "6a6e34c9c4d0e314ea782f10",
+    "customMedia": [],
+    "scheduledFor": "2026-12-23T01:30:00.000Z",
+    "status": "published",
+    "publishedAt": "2026-12-23T01:32:00.271Z",
+    "platformPostId": "18466588987132032",
+    "platformPostUrl": "https://www.instagram.com/reel/DhRc9JwNbMC/",
+    "publishAttempts": 1,
+    "contentHash": "0eecfe14d9e694e295db4cd1af1075e3"
+   }
+  ],
+  "origin": "zernio"
+ },
+ {
   "_id": "6b27a50dd10f22bc5513a51c",
   "userId": {
    "_id": "6a6e34c9c4d0e314ea782eb2",
@@ -48,7 +114,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -114,7 +180,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -180,7 +246,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -246,7 +312,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -312,7 +378,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -378,7 +444,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -444,7 +510,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -510,7 +576,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -576,7 +642,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -642,7 +708,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -708,7 +774,7 @@
      "platform": "instagram",
      "username": "studydyeing",
      "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
+     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwG_YLYB&_nc_oc=AdoKGOQPSSItxw5kjG4b56QeN2_1J1K56J6AAsBA2qrSiO8rVc5ib7WUmccW5bi7_Ic&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=qDeA1MWe8Up9VLwRC8wQ6A&_nc_tpa=Q5bMBQJ5cu1DH-gxPTSIf2kAE8S9eumUKxZj4OoZ5bn1EZ8weA59EfkN7xWMXHIhR9SbzXqct09fuP2i3A&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUIa-iZBdPw4XroCJEdOq4Wx8PZ0Us1FDXWLKAyu8VfNw&oe=6B311FBC",
      "isActive": true,
      "profileId": "6a6e34c9c4d0e314ea782f10"
     },
@@ -721,72 +787,6 @@
     "platformPostUrl": "https://www.instagram.com/reel/DgSXedGRX4u/",
     "publishAttempts": 1,
     "contentHash": "ca98064547e74eb47a26736e04b22927"
-   }
-  ],
-  "origin": "zernio"
- },
- {
-  "_id": "6b0983cac790046021f93af2",
-  "userId": {
-   "_id": "6a6e34c9c4d0e314ea782eb2",
-   "name": "Mohammed Yakub",
-   "email": "mohammedyakubpasha880@gmail.com",
-   "image": "https://lh3.googleusercontent.com/a/ACg8ocIn4BxF5b3tPPSwoLDNvH2asjN-fX518EripQDIg_pmksri1w=s96-c"
-  },
-  "workspaceId": "6b0049b6db5770c0e8fdf735",
-  "title": "",
-  "content": "\ud83d\ude48 Too funny to handle!\n\nViral Pinterest video #e1_AfqPShz-QzXlXT7LiUYsybfWX9q8A5SrJILoC67HM_GVy7PwyPJg\n\nSave this for later! \ud83d\udccc\n\n#funny #comedy #reels #explore #fyp",
-  "mediaItems": [
-   {
-    "_id": "6b0983cac790046021f93af5",
-    "url": "https://v1.pinimg.com/videos/mc/expMp4/e6/f8/61/e6f86124f790cd35304e3b34e2100349_t1.mp4",
-    "type": "video"
-   }
-  ],
-  "scheduledFor": "2026-11-28T05:30:00.000Z",
-  "timezone": "Asia/Kolkata",
-  "status": "published",
-  "tags": [],
-  "hashtags": [],
-  "mentions": [],
-  "visibility": "public",
-  "crosspostingEnabled": true,
-  "metadata": {
-   "usageCounted": true
-  },
-  "publishingClaimedAt": "2026-11-28T05:30:21.688Z",
-  "recycling": {
-   "enabled": false,
-   "gapFreq": "month",
-   "recycleCount": 0,
-   "contentVariations": [],
-   "contentVariationIndex": 0
-  },
-  "lastEnqueuedAt": "2026-11-28T05:30:35.705Z",
-  "createdAt": "2026-11-27T13:21:14.769Z",
-  "updatedAt": "2026-11-28T05:32:48.538Z",
-  "platforms": [
-   {
-    "_id": "6b0983cac790046021f93af3",
-    "platform": "instagram",
-    "accountId": {
-     "_id": "6a6e3541df17280d939c7c5e",
-     "platform": "instagram",
-     "username": "studydyeing",
-     "displayName": "studydying",
-     "profilePicture": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-19/766052831_17977083864081308_4998037959198448065_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=GN8JqS2c49ABEN4-AMEZ8QsLmVxFbmNDAQAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4yMzYuQzMifQ%3D%3D&_nc_ohc=i-IAEUw5q9wQ7kNvwEAU7G2&_nc_oc=Ado3HabrLVDYKmBo2T6SIBtpSjKRUSX2Fz9wxCRA91nR1Oxkgf06sLXArar3ndvZfoo&_nc_zt=24&_nc_ht=scontent-cdg4-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_gid=Ej0v45YBst4F18vGilhyUQ&_nc_tpa=Q5bMBQI3B_51tFAzfmwPjCmEbhBbgFb-WBRqIp5QpJpkcNfBI7bTLx_gWxI01PcGRF3rnWRjgCfC8TygIQ&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQW-xa4znerKisWGtA-nBSkgEk2zqJbX25EDRLqVdvgmQw&oe=6B2FCE3C",
-     "isActive": true,
-     "profileId": "6a6e34c9c4d0e314ea782f10"
-    },
-    "profileId": "6a6e34c9c4d0e314ea782f10",
-    "customMedia": [],
-    "scheduledFor": "2026-11-28T05:30:00.000Z",
-    "status": "published",
-    "publishedAt": "2026-11-28T05:32:48.466Z",
-    "platformPostId": "18110739347253533",
-    "platformPostUrl": "https://www.instagram.com/reel/DgRguS2hmat/",
-    "publishAttempts": 1,
-    "contentHash": "0606837213ecaa16bce95493f3a8b2de"
    }
   ],
   "origin": "zernio"
